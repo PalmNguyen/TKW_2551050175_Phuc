@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme{
+
+    /* Màu thương hiệu*/
+    --color-brand-100: #E0E7FF;
+    --color-brand-300: #A5B4FC;
+    --color-brand-500: #6366F1;
+    --color-brand-600: #4F46E5;
+    --color-brand-700: #4338CA;
+
+    /* Màu nhấn */
+    --color-accent-100: #FEE2E2;
+    --color-accent-300: #FCA5A5;
+    --color-accent-500: #F59E0B;
+    --color-accent-600: #DC2626;
+    --color-accent-700: #B91C1C;
+
+    /* Màu chữ */
+    --color-ink-300: #D4D4D8;
+    --color-ink-500: #71717A;
+    --color-ink-700: #3F3F46;
+    --color-ink-900: #18181B;
+
+    --color-muted-300: #D4D4D8;
+    --color-muted-400: #A1A1AA;
+    --color-muted-500: #71717A;
+    --color-muted-600: #52525B;
+
+   --color-line-100: #F4F4F5;
+    --color-line-200: #E4E4E7;
+    --color-line-300: #D4D4D8;
+    --color-line-700: #3F3F46;
+
+    --color-surface-50:  #FAFAFA;
+    --color-surface-100: #F4F4F5;
+    --color-surface-200: #E4E4E7;
+    --color-surface-900: #18181B;
+    --color-surface-950: #09090B;
+
+    /* Font chữ */  
+    --font-display: "Sora", system-ui, sans-serif;
+    --font-body: "Inter", system-ui, sans-serif;
+
+    /* Bo góc */
+    --radius-card: 0.875rem;
+    --radius-pill: 0.5rem;
+
+    /* Heading */
+    --text-h1: 48px;
+    --text-h2: 36px;
+    --text-h3: 28px;
+
+    /* Body */
+    --text-lg: 20px;
+    --text-base: 16px;
+    --text-sm: 14px;
+    --text-xs: 12px; 
+
+    /* Padding dọc section */
+    --spacing-section: 96px;
+  
+}
