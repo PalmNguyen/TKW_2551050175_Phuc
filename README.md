@@ -7,7 +7,7 @@
 
 ## 👥 2. Hướng đến đối tượng nào?
 * **Đối tượng hướng đến:**
-    * Những người đam mê sưu tầm mô hình (figure), các tín đồ anime, manga, game.
+    * Những người đam mê sưu tầm mô hình (figure).
     * Người có nhu cầu mua quà tặng độc đáo hoặc trang trí góc làm việc, không gian sống.
 
 ## 💎 3. Giá trị mang lại?

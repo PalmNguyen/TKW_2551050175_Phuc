@@ -1,7 +1,7 @@
 {
-  "name": "web-mo-hinh-tinh",
+  "name": "Figure Store VN",
   "version": "1.0.0",
-  "description": "Trang web bán mô hình tĩnh",
+  "description": "Trang web bán mô hình, figure, action figure, mô hình anime, mô hình game, mô hình phim",
   "main": "index.js",
   "scripts": {
     "dev": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
