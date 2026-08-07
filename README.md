@@ -1,6 +1,25 @@
-Chủ đề: Mô hình
+# tkw_2551050175_Phuc
+# CỬA HÀNG MÔ HÌNH (MODEL STORE)
 
-Sản phẩm: Cửa hàng chuyên cung cấp mô hình
+## 📌 1. Thông tin sản phẩm
+* **Tên sản phẩm:** Model Store (Cửa hàng mô hình)
+* **Mô hình kinh doanh:** Bán lẻ trực tuyến (E-commerce), cung cấp đa dạng các loại mô hình (nhân vật, tĩnh, trưng bày).
+
+## 👥 2. Hướng đến đối tượng nào?
+* **Đối tượng hướng đến:**
+    * Những người đam mê sưu tầm mô hình (figure), các tín đồ anime, manga, game.
+    * Người có nhu cầu mua quà tặng độc đáo hoặc trang trí góc làm việc, không gian sống.
+
+## 💎 3. Giá trị mang lại?
+* **Sản phẩm chất lượng:** Cung cấp mô hình đa dạng, đảm bảo thẩm mỹ và chi tiết sắc nét cho người sưu tầm.
+* **Trải nghiệm mua sắm hiện đại:** Giao diện trực quan, dễ dàng tìm kiếm và lựa chọn sản phẩm theo sở thích.
+* **Kết nối cộng đồng:** Là điểm đến tin cậy cho những người cùng đam mê sở thích sưu tầm mô hình.
+
+---
+
+## 🎨 4. Design System (Quy chuẩn Thiết kế)
+
+### 🔴 Bảng màu (Color Palette)
 
 Chọn màu:
 1. Màu thương hiệu 
