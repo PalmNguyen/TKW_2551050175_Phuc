@@ -19,7 +19,7 @@
 
 ## 🎨 4. Design System (Quy chuẩn Thiết kế)
 
-### 🔴 Bảng màu (Color Palette)
+### 🔴 Bảng màu & các dữ liệu khác (Color Palette)
 
 Chọn màu:
 1. Màu thương hiệu 
