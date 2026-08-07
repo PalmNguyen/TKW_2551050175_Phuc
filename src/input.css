@@ -46,6 +46,16 @@
     --radius-card: 0.875rem;
     --radius-pill: 0.5rem;
 
+    /* Figma       TailwindCss
+    2px         rounded-sm
+    4px         rounded
+    6px         rounded-md
+    8px         rounded-lg
+    12px        rounded-xl
+    16px        rounded-2xl
+    24px        rounded-3xl
+    999px       rounded-full //Bo tròn hoàn toàn */
+
     /* Heading */
     --text-h1: 48px;
     --text-h2: 36px;
