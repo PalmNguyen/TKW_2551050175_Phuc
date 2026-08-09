@@ -92,3 +92,17 @@ Chọn màu:
 
 7. Padding dọc section:
     --spacing-section: 96x96 px;
+
+
+
+*** Thay đổi bố cục section ***
+1. Hero
+2. Cam kết
+3. Pre-Order
+4. Sản phẩm nổi bật/ Bán chạy
+5. Danh mục/ Thương hiệu
+6. Số liệu
+7. Cảm nhận khách hàng
+8. FAQ
+9. Đăng ký tài khoản
+10. Footer
