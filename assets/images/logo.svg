@@ -1,0 +1,30 @@
+<svg
+  width="32"
+  height="32"
+  viewBox="0 0 32 32"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <!-- Khối logo -->
+  <path
+    d="M16 3L28 9.5V22.5L16 29L4 22.5V9.5L16 3Z"
+    fill="#4F46E5"
+  />
+
+ <!-- Khối trắng bên trong -->
+<path
+    d="M16 8L22 11.5V18.5L16 22L10 18.5V11.5L16 8Z"
+    fill="white"
+/>
+
+<!-- Đường chia khối -->
+<path
+    d="M16 8V15
+       M10 11.5L16 15L22 11.5
+       M16 15V22"
+    stroke="#4F46E5"
+    stroke-width="1.5"
+    stroke-linejoin="round"
+    stroke-linecap="round"
+/>
+</svg>
