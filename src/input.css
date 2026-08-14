@@ -6,79 +6,56 @@
 @theme{
 
     /* Màu thương hiệu chính*/
-    --color-brand-100: #E0E7FF;
-    --color-brand-300: #A5B4FC;
-    --color-brand-500: #6366F1;
-    --color-brand-600: #4F46E5;
-    --color-brand-700: #4338CA;
+    --color-brand-50:  #f0f9f3;
+    --color-brand-100: #dbf0e1;
+    --color-brand-500: #389161;
+    --color-brand-600: #27744c;
+    --color-brand-700: #1f5d3e; 
+    --color-brand-900: #173d2b;
 
     /* Màu nhấn */
-    --color-accent-100: #FEE2E2;
-    --color-accent-300: #FCA5A5;
-    --color-accent-500: #F59E0B;
-    --color-accent-600: #DC2626;
-    --color-accent-700: #B91C1C;
+    --color-accent-300: #ceaf76;
+    --color-accent-400: #c59d5f;
+    --color-accent-500: #b08042;
 
-    /* Chữ và nền. Mỗi vai trò có một cặp sáng/tối để buổi 3 dùng lại */
-    --color-ink:          #18181B;
-    --color-ink-invert:   #FAFAFA;
-    --color-muted:        #71717A;
-    --color-muted-invert: #A1A1AA;
-    --color-line:         #E4E4E7;
-    --color-line-invert:  #3F3F46;
-    --color-surface:      #FAFAFA;
-    --color-surface-alt:  #F4F4F5;
-    --color-surface-dark: #18181B;
-    --color-surface-dark-alt: #09090B;
+    /* Chữ và nền (Mỗi vai trò có 1 cặp token sáng/ tối) */
+    --color-ink:         #0e1b18;
+    --color-ink-invert:   #f8fafc;
+
+    --color-muted:        #5a6e67;
+    --color-muted-invert: #94a3b8;
+
+    --color-line:         #e0e7e4;
+    --color-line-invert:  #223a33;
+
+    --color-surface:      #ffffff;
+    --color-surface-alt:  #f4f7f5;
+
+    --color-surface-dark:     #0b1613;
+    --color-surface-dark-alt: #132521;
 
     /* Font chữ */  
-    --font-display: "Sora", system-ui, sans-serif;
+    --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
     --font-body: "Inter", system-ui, sans-serif;
 
     /* Bo góc */
     --radius-card: 0.875rem;
     --radius-pill: 999px;
-
-    /* Figma       TailwindCss
-    2px         rounded-sm
-    4px         rounded
-    6px         rounded-md
-    8px         rounded-lg
-    12px        rounded-xl
-    16px        rounded-2xl
-    24px        rounded-3xl
-    999px       rounded-full //Bo tròn hoàn toàn */
-
-    /* Heading */
-    --text-h1: 48px;
-    --text-h2: 36px;
-    --text-h3: 28px;
-
-    /* Body */
-    --text-lg: 20px;
-    --text-base: 16px;
-    --text-sm: 14px;
-    --text-xs: 12px; 
-
-    /* Padding dọc section */
-    --spacing-section: 96px;
-  
 }
 
 @layer base {
     html {
-       scroll-behavior: smooth;
-    scroll-padding-top: 5rem;   /* chừa chỗ cho navbar dính */
+      scroll-behavior: smooth;
+      scroll-padding-top: 5rem;   /* chừa chỗ cho navbar dính */
     }
 
     body {
-        @apply bg-[#e5e7eb] text-ink font-body antialiased;
+      @apply bg-surface text-ink font-body antialiased;
     }
 
     h1, h2, h3 {
-    @apply font-display tracking-tight;
+      @apply font-display tracking-tight;
   }
-
 
   :focus-visible {
     @apply outline-2 outline-offset-2 outline-brand-600;
