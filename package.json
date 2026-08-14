@@ -1,7 +1,7 @@
 {
-  "name": "Figure Store VN",
+  "name": "CueManager",
   "version": "1.0.0",
-  "description": "Trang web bán mô hình, figure, action figure, mô hình anime, mô hình game, mô hình phim",
+  "description": "CueManager giúp chủ quán bida mở bàn, tính tiền giờ theo loại bàn và quản lý doanh thu, hoa hồng nhân viên không lo thất thoát.",
   "main": "index.js",
   "scripts": {
     "dev": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
