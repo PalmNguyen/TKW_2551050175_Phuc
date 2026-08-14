@@ -1,3 +1,4 @@
+<!-- Trang chủ -->
 <!DOCTYPE html>
 <html lang="vi">
 
@@ -6,6 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Figure Store</title>
+    <meta name="description" content="Figure Store giúp bạn dễ dàng sưu tầm các mẫu figure anime, game chính hãng cao cấp, cập nhật mẫu mới liên tục và giao hàng an toàn toàn quốc." />
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,229 +18,400 @@
 
 <body>
 
-    <a href="#main">Bỏ qua đến nội dung chính</a>
+    <a href="#main"
+    class="btn btn-primary sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50">
+    Bỏ qua đến nội dung chính
+    </a>
 
-    <header>
 
-        <!-- SECTION 1 - NAVBAR -->
-        <section aria-labelledby="navbar-title">
+    <!-- ===============================================
+                        SECTION 1 - NAVBAR 
+         =============================================== -->
+    <header class="sticky top-0 z-40 border-b border-line bg-surface/85 backdrop-blur">
+        <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4"
+            aria-label="Điều hướng chính">
 
-            <h2 id="navbar-title">Thanh điều hướng</h2>
+        
+            <a href="./index.html" class="flex items-center gap-2.5">
+                <!-- Logo -->
+                <img
+                    src="./assets/logos/main_logo.svg"
+                    alt="Figure Store"
+                    class="h-17 w-17"
+                >
 
-            <nav aria-label="Điều hướng chính">
+                <span class="font-display text-xl font-extrabold text-brand-600">
+                    FIGURE STORE
+                </span>
+            </a>
 
-                <a href="#">Figure Store</a>
+            <!-- Menu -->
+            <ul class="hidden items-center gap-8 text-sm font-medium lg:flex">
+                <li><a href="#trang-chu" class="hover:text-brand-600">Trang chủ</a></li>
+                <li><a href="#san-pham" class="hover:text-brand-600">Sản phẩm</a></li>
+                <li><a href="#thuong-hieu" class="hover:text-brand-600">Thương hiệu</a></li>
+                <li><a href="#ve-chung-toi" class="hover:text-brand-600">Về chúng tôi</a></li>
+            </ul>
 
-                <ul>
-                    <li><a href="#hero">Trang chủ</a></li>
-                    <li><a href="#features">Tính năng</a></li>
-                    <li><a href="#statistics">Thống kê</a></li>
-                    <li><a href="#pricing">Bảng giá</a></li>
-                    <li><a href="#faq">FAQ</a></li>
-                </ul>
+            <div class="flex items-center gap-2">
+                <a href="#cta" class="btn btn-primary hidden lg:inline-flex">Đăng nhập</a>
 
-                <button>Đăng nhập</button>
+                <!-- Nút hamburger dùng <button> vì nó THỰC HIỆN MỘT HÀNH ĐỘNG.
+                    Markup có sẵn từ buổi 1; buổi 4 mới gắn JavaScript cho chạy. -->
+                <button type="button"
+                        class="grid h-10 w-10 place-items-center rounded-pill border border-line lg:hidden"
+                        aria-expanded="false" aria-controls="nav-mobile" aria-label="Mở menu">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                    <path d="M4 7h16M4 12h16M4 17h16" />
+                </svg>
+                </button>
+            </div>
+        </nav>
 
-            </nav>
+    <!-- Menu mobile: khung có sẵn, chưa mở được. Buổi 4 xử lý. -->
+    <div id="nav-mobile" class="hidden border-t border-line px-5 pb-6 pt-4 lg:hidden">
+      <ul class="flex flex-col gap-1 text-base font-medium">
+        <li><a href="#trang-chu" class="block rounded-lg px-3 py-2.5 hover:bg-surface-alt">Trang chủ</a></li>
+        <li><a href="#san-pham" class="block rounded-lg px-3 py-2.5 hover:bg-surface-alt">Sản phẩm</a></li>
+        <li><a href="#thuong-hieu" class="block rounded-lg px-3 py-2.5 hover:bg-surface-alt">Thương hiệu</a></li>
+        <li><a href="#ve-chung-toi" class="block rounded-lg px-3 py-2.5 hover:bg-surface-alt">Về chúng tôi</a></li>
+      </ul>
+      <a href="#cta" class="btn btn-primary btn-lg mt-4 w-full">Đăng nhập</a>
+    </div>
+  </header>
 
-        </section>
-
-    </header>
 
     <main id="main">
 
-        <!-- SECTION 2 - HERO -->
-        <section id="hero" aria-labelledby="hero-title">
+    <!-- ===============================================
+                    SECTION 2 - HERO 
+       =============================================== -->
 
-            <h1 id="hero-title">
-                Mô Hình Anime Chính Hãng
-            </h1>
+        <section class="section grid items-center gap-14 lg:grid-cols-2 lg:gap-16"
+            aria-labelledby="hero-title">
+        
+            <!-- 1. HÌNH NỀN PHỦ TOÀN BỘ SECTION -->
+            <img 
+                src="./assets/images/Background-image.jpg" 
+                alt="Mô hình Figure Store" 
+                class="absolute inset-0 -z-10 h-full w-full object-cover object-[100%_50%] opacity-25"
+            />  
 
-            <p>
-                Bộ sưu tập mô hình chất lượng cao dành cho người yêu thích anime, manga và game.
-            </p>
+            <!-- 2. NỘI DUNG CHỮ NẰM ĐÈ LÊN TRÊN -->
+            <div>
+                <p class="eyebrow">Nâng tầm bộ sưu tập của bạn</p>
 
-            <a href="#pricing">Khám phá ngay</a>
+                <h1 id="hero-title" class="mt-4 text-4xl font-extrabold leading-[1.1] sm:text-5xl lg:text-6xl">
+                    Đắm chìm trong<br />
+                    thế giới mô hình<br />
+                    đỉnh cao.
+                </h1>
+
+                <p class="mt-6 max-w-lg text-lg text-muted">
+                    Figure Store cung cấp mô hình chính hãng từ các thương hiệu hàng đầu thế giới. Chất lượng — Đa dạng — Đam mê.
+                </p>
+
+                <div class="mt-8 flex flex-wrap gap-3">
+                    <a href="#san-pham" class="btn btn-primary btn-lg">Khám phá ngay</a>
+                    <a href="#thuong-hieu" class="btn btn-ghost btn-lg">Bộ sưu tập</a>
+                </div>
+
+                <p class="mt-5 text-sm text-muted">
+                    Chính hãng 100% · Cập nhật mẫu mới · Giao hàng toàn quốc
+                </p>
+            </div>
 
         </section>
 
-        <!-- SECTION 3 - LOGO KHÁCH HÀNG -->
-        <section aria-labelledby="client-title">
 
-            <h2 id="client-title">
-                Thương hiệu đối tác
-            </h2>
+        <!-- ===============================================
+                    SECTION 3 - LOGO KHÁCH HÀNG
+             =============================================== -->
 
-            <ul>
-                <li>Bandai</li>
-                <li>Good Smile Company</li>
-                <li>Kotobukiya</li>
-                <li>Banpresto</li>
-                <li>Megahouse</li>
-            </ul>
+        <!-- Dùng div bao ngoài có w-full để tràn màn hình -->
+        <section aria-labelledby="doitac-title">
+            <div class="w-full border-t-4 border-b-4 border-transparent hover:border-gray-300 transition-all duration-300 bg-white py-12">
+                <!-- Thẻ div này chứa nội dung, căn giữa và giới hạn độ rộng max-w-6xl -->
+                <div class="mx-auto max-w-6xl px-5">
+                    
+                    <h2 id="client-title" class="text-center text-3xl font-extrabold uppercase tracking-wider text-brand-600 mb-8">
+                        THƯƠNG HIỆU CHÍNH HÃNG
+                    </h2>
 
+                    <ul class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 items-center justify-items-center gap-12">
+                        <li>
+                            <img src="./assets/logos/bandai-1.svg" alt="Bandai" class="h-16 w-auto object-contain">
+                        </li>
+                        <li>
+                            <img src="./assets/logos/good_smile_company.svg.webp" alt="Good Smile Company" class="h-16 w-auto object-contain">
+                        </li>
+                        <li>
+                            <img src="./assets/logos/kotobukiya.svg.png" alt="Kotobukiya" class="h-16 w-auto object-contain">
+                        </li>
+                        <li>
+                            <img src="./assets/logos/banpresto-1.svg" alt="Banpresto" class="h-16 w-auto object-contain">
+                        </li>
+                        <li>
+                            <img src="./assets/logos/image.png" alt="Megahouse" class="h-16 w-auto object-contain mix-blend-multiply">
+                        </li>
+                    </ul>
+                </div>
+            </div>
         </section>
 
-        <!-- SECTION 4 - TÍNH NĂNG -->
+
+        <!-- ===============================================
+                    SECTION 4 - CAM KẾT
+             =============================================== -->
+
         <section id="features" aria-labelledby="feature-title">
+            <div class="section">
+                <h2 id="feature-title" class="text-center text-3xl font-extrabold uppercase tracking-wider text-brand-600">
+                    CAM KẾT VỀ CHẤT LƯỢNG VÀ DỊCH VỤ
+                </h2>
 
-            <h2 id="feature-title">
-                Tính năng nổi bật
+                <ul class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                    <li class="flex flex-col gap-4 rounded-2xl bg-white p-6 shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:border-brand-400">
+                        <span class="grid h-11 w-11 place-items-center rounded-lg bg-brand-100 text-brand-600 font-bold">
+                            ✓
+                        </span>
+                        <h3 class="text-lg font-bold text-ink-900">Chính hãng 100%</h3>
+                        <p class="text-muted-600">Tất cả sản phẩm đều có nguồn gốc rõ ràng.</p>
+                    </li>
+
+                    <li class="flex flex-col gap-4 rounded-2xl bg-white p-6 shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:border-brand-400">
+                        <span class="grid h-11 w-11 place-items-center rounded-lg bg-brand-100 text-brand-600 font-bold">
+                            📦
+                        </span>
+                        <h3 class="text-lg font-bold text-ink-900">Đóng gói cẩn thận</h3>
+                        <p class="text-muted-600">Hạn chế tối đa hư hỏng khi vận chuyển.</p>
+                    </li>
+
+                    <li class="flex flex-col gap-4 rounded-2xl bg-white p-6 shadow-sm border border-gray-200 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:border-brand-400">
+                        <span class="grid h-11 w-11 place-items-center rounded-lg bg-brand-100 text-brand-600 font-bold">
+                            🔄
+                        </span>
+                        <h3 class="text-lg font-bold text-ink-900">Hỗ trợ đổi trả</h3>
+                        <p class="text-muted-600">Đổi sản phẩm nếu có lỗi từ nhà sản xuất.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        
+
+        <!-- ===============================================
+                    SECTION 5 - SỐ LIỆU
+             =============================================== -->
+        
+        <section aria-labelledby="solieu-title">
+            <h2 id="solieu-title" class="text-center text-3xl font-extrabold tracking-tight text-brand-600 mb-12">
+                NHỮNG CON SỐ ẤN TƯỢNG
             </h2>
 
-            <ul>
+            <!-- Dùng dl làm container, chia 3 cột cho đúng với 3 nội dung của bạn -->
+            <dl class="grid grid-cols-1 gap-8 text-center sm:grid-cols-3">
+                
+                <!-- Cột 1: Mẫu mô hình -->
+                <div class="flex flex-col items-center">
+                    <div class="flex items-center gap-2 text-brand-600">
+                        <span class="text-2xl">📦</span>
+                        <dd class="font-display text-3xl font-extrabold">500+</dd>
+                    </div>
+                    <dt class="mt-1 text-sm text-muted-600">Mẫu mô hình</dt>
+                </div>
 
-                <li>
-                    <h3>Chính hãng 100%</h3>
-                    <p>Tất cả sản phẩm đều có nguồn gốc rõ ràng.</p>
-                </li>
+                <!-- Cột 2: Khách hàng -->
+                <div class="flex flex-col items-center">
+                    <div class="flex items-center gap-2 text-brand-600">
+                        <span class="text-2xl">❤️</span>
+                        <dd class="font-display text-3xl font-extrabold">2.000+</dd>
+                    </div>
+                    <dt class="mt-1 text-sm text-muted-600">Khách hàng tin tưởng
 
-                <li>
-                    <h3>Đóng gói cẩn thận</h3>
-                    <p>Hạn chế tối đa hư hỏng khi vận chuyển.</p>
-                </li>
+                    </dt>                    
+                </div>
 
-                <li>
-                    <h3>Hỗ trợ đổi trả</h3>
-                    <p>Đổi sản phẩm nếu có lỗi từ nhà sản xuất.</p>
-                </li>
-
-            </ul>
-
+                <!-- Cột 3: Thương hiệu -->
+                <div class="flex flex-col items-center">
+                    <div class="flex items-center gap-2 text-brand-600">
+                        <span class="text-2xl">👑</span>
+                        <dd class="font-display text-3xl font-extrabold">30+</dd>                        
+                    </div>
+                    <dt class="mt-1 text-sm text-muted-600">
+                        Thương hiệu hợp tác
+                    </dt>
+                </div>
+            </dl>
         </section>
 
-        <!-- SECTION 5 - SỐ LIỆU -->
-        <section id="statistics" aria-labelledby="stats-title">
+        <!-- ===============================================
+                    SECTION 6 - CẢM NHẬN CỦA KHÁCH HÀNG
+             =============================================== -->
 
-            <h2 id="stats-title">
-                Thống kê
-            </h2>
+        <section aria-labelledby="testimonial-title" class="py-16 bg-surface-50 border-t border-gray-200">
+            <div class="mx-auto w-full max-w-6xl px-5">
+                <h2 id="testimonial-title" class="text-center text-3xl font-extrabold tracking-tight text-brand-600 mb-12">
+                    CẢM NHẬN CỦA KHÁCH HÀNG
+                </h2>
 
-            <ul>
+                <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+                    
+                    <!-- Đánh giá 1: 3 sao -->
+                    <figure class="flex flex-col rounded-2xl bg-white p-6 shadow-sm border border-gray-200 justify-between">
+                        <div>
+                            <div class="flex text-amber-400 text-xl mb-3">
+                                ★★★☆☆
+                            </div>
+                            <blockquote class="text-ink-800 text-sm italic">
+                                "Sản phẩm tạm ổn, đóng gói kỹ nhưng thời gian giao hàng lâu hơn so với dự kiến."
+                            </blockquote>
+                        </div>
+                        <figcaption class="mt-6 flex items-center gap-3 border-t border-gray-100 pt-4">
+                            <div class="h-9 w-9 flex items-center justify-center rounded-full bg-brand-100 text-brand-600 font-bold text-sm">H</div>
+                            <div>
+                                <span class="block font-bold text-ink-900 text-sm">Thành Tài</span>
+                                <cite class="text-xs text-muted-600 not-italic">Khách hàng</cite>
+                            </div>
+                        </figcaption>
+                    </figure>
 
-                <li>
-                    <strong>500+</strong>
-                    <p>Mẫu mô hình</p>
-                </li>
+                    <!-- Đánh giá 2: 4 sao -->
+                    <figure class="flex flex-col rounded-2xl bg-white p-6 shadow-sm border border-gray-200 justify-between">
+                        <div>
+                            <div class="flex text-amber-400 text-xl mb-3">
+                                ★★★★☆
+                            </div>
+                            <blockquote class="text-ink-800 text-sm italic">
+                                "Mô hình đẹp, chi tiết. Hơi tiếc là hộp bị móp nhẹ một góc nhỏ do vận chuyển."
+                            </blockquote>
+                        </div>
+                        <figcaption class="mt-6 flex items-center gap-3 border-t border-gray-100 pt-4">
+                            <div class="h-9 w-9 flex items-center justify-center rounded-full bg-brand-100 text-brand-600 font-bold text-sm">M</div>
+                            <div>
+                                <span class="block font-bold text-ink-900 text-sm">Mai Hương</span>
+                                <cite class="text-xs text-muted-600 not-italic">Người sưu tầm</cite>
+                            </div>
+                        </figcaption>
+                    </figure>
 
-                <li>
-                    <strong>10.000+</strong>
-                    <p>Khách hàng</p>
-                </li>
+                    <!-- Đánh giá 3: 5 sao -->
+                    <figure class="flex flex-col rounded-2xl bg-white p-6 shadow-sm border border-gray-200 justify-between">
+                        <div>
+                            <div class="flex text-amber-400 text-xl mb-3">
+                                ★★★★★
+                            </div>
+                            <blockquote class="text-ink-800 text-sm italic">
+                                "Shop tư vấn rất nhiệt tình, hàng chính hãng 100% nguyên seal. Sẽ ủng hộ lâu dài."
+                            </blockquote>
+                        </div>
+                        <figcaption class="mt-6 flex items-center gap-3 border-t border-gray-100 pt-4">
+                            <div class="h-9 w-9 flex items-center justify-center rounded-full bg-brand-100 text-brand-600 font-bold text-sm">D</div>
+                            <div>
+                                <span class="block font-bold text-ink-900 text-sm">Hoàng Giang</span>
+                                <cite class="text-xs text-muted-600 not-italic">Khách VIP</cite>
+                            </div>
+                        </figcaption>
+                    </figure>
 
-                <li>
-                    <strong>50+</strong>
-                    <p>Thương hiệu</p>
-                </li>
+                    <!-- Đánh giá 4: 5 sao -->
+                    <figure class="flex flex-col rounded-2xl bg-white p-6 shadow-sm border border-gray-200 justify-between">
+                        <div>
+                            <div class="flex text-amber-400 text-xl mb-3">
+                                ★★★★★
+                            </div>
+                            <blockquote class="text-ink-800 text-sm italic">
+                                "Đóng gói siêu cẩn thận chống sốc nhiều lớp. Figure bên trong đẹp, chi tiết không có điểm chê."
+                            </blockquote>
+                        </div>
+                        <figcaption class="mt-6 flex items-center gap-3 border-t border-gray-100 pt-4">
+                            <div class="h-9 w-9 flex items-center justify-center rounded-full bg-brand-100 text-brand-600 font-bold text-sm">Q</div>
+                            <div>
+                                <span class="block font-bold text-ink-900 text-sm">Quang Huy</span>
+                                <cite class="text-xs text-muted-600 not-italic">Khách hàng thân thiết</cite>
+                            </div>
+                        </figcaption>
+                    </figure>
 
-            </ul>
-
-        </section>
-
-        <!-- SECTION 6 - CẢM NHẬN -->
-        <section aria-labelledby="testimonial-title">
-
-            <h2 id="testimonial-title">
-                Cảm nhận khách hàng
-            </h2>
-
-            <article>
-
-                <h3>Nguyễn Văn A</h3>
-
-                <p>
-                    Mô hình đẹp, giao hàng nhanh và đóng gói rất chắc chắn.
-                </p>
-
-            </article>
-
-            <article>
-
-                <h3>Trần Thị B</h3>
-
-                <p>
-                    Dịch vụ tốt, sản phẩm đúng như hình.
-                </p>
-
-            </article>
-
+                </div>
+            </div>
         </section>
 
         <!-- SECTION 7 - BẢNG GIÁ -->
-        <section id="pricing" aria-labelledby="pricing-title">
+        <section id="pricing" aria-labelledby="pricing-title" class = "py-20">
+            <div class="mx-auto w-full max-w-6xl px-5">
+                <h2 id="pricing-title">
+                    Bảng giá
+                </h2>
 
-            <h2 id="pricing-title">
-                Bảng giá
-            </h2>
+                <article>
 
-            <article>
+                    <h3>Basic</h3>
 
-                <h3>Basic</h3>
+                    <p>299.000 VNĐ</p>
 
-                <p>299.000 VNĐ</p>
+                    <button>Mua ngay</button>
 
-                <button>Mua ngay</button>
+                </article>
 
-            </article>
+                <article>
 
-            <article>
+                    <h3>Premium</h3>
 
-                <h3>Premium</h3>
+                    <p>999.000 VNĐ</p>
 
-                <p>999.000 VNĐ</p>
+                    <button>Mua ngay</button>
 
-                <button>Mua ngay</button>
-
-            </article>
-
+                </article>
+            </div>
         </section>
 
         <!-- SECTION 8 - FAQ -->
-        <section id="faq" aria-labelledby="faq-title">
+        <section id="faq" aria-labelledby="faq-title" class = "py-20">
+            <div class="mx-auto w-full max-w-6xl px-5">
+                <h2 id="faq-title">
+                    Câu hỏi thường gặp
+                </h2>
 
-            <h2 id="faq-title">
-                Câu hỏi thường gặp
-            </h2>
+                <details>
 
-            <details>
+                    <summary>Mô hình có phải hàng chính hãng không?</summary>
 
-                <summary>Mô hình có phải hàng chính hãng không?</summary>
+                    <p>Có. Tất cả sản phẩm đều là hàng chính hãng.</p>
 
-                <p>Có. Tất cả sản phẩm đều là hàng chính hãng.</p>
+                </details>
 
-            </details>
+                <details>
 
-            <details>
+                    <summary>Có đổi trả được không?</summary>
 
-                <summary>Có đổi trả được không?</summary>
+                    <p>Có. Hỗ trợ đổi trả khi sản phẩm bị lỗi.</p>
 
-                <p>Có. Hỗ trợ đổi trả khi sản phẩm bị lỗi.</p>
+                </details>
 
-            </details>
+                <details>
 
-            <details>
+                    <summary>Thời gian giao hàng bao lâu?</summary>
 
-                <summary>Thời gian giao hàng bao lâu?</summary>
+                    <p>Từ 2 đến 5 ngày làm việc.</p>
 
-                <p>Từ 2 đến 5 ngày làm việc.</p>
-
-            </details>
-
+                </details>
+            </div>
         </section>
 
         <!-- SECTION 9 - CTA -->
-        <section aria-labelledby="cta-title">
+        <section aria-labelledby="cta-title" class = "py-20">
+            <div class="mx-auto w-full max-w-6xl px-5">
+                <h2 id="cta-title">
+                    Bắt đầu sưu tập ngay hôm nay
+                </h2>
 
-            <h2 id="cta-title">
-                Bắt đầu sưu tập ngay hôm nay
-            </h2>
+                <p>
+                    Khám phá hàng trăm mẫu mô hình chính hãng với nhiều ưu đãi hấp dẫn.
+                </p>
 
-            <p>
-                Khám phá hàng trăm mẫu mô hình chính hãng với nhiều ưu đãi hấp dẫn.
-            </p>
-
-            <button>Mua ngay</button>
-
+                <button>Mua ngay</button>
+            </div>
         </section>
 
     </main>
@@ -246,28 +419,28 @@
     <!-- SECTION 10 - FOOTER -->
     <footer>
 
-        <section aria-labelledby="footer-title">
+        <section aria-labelledby="footer-title" class = "py-20">
+            <div class="mx-auto w-full max-w-6xl px-5">
+                <h2 id="footer-title">
+                    Thông tin liên hệ
+                </h2>
 
-            <h2 id="footer-title">
-                Thông tin liên hệ
-            </h2>
+                <p>Email: support@figurestore.vn</p>
 
-            <p>Email: support@figurestore.vn</p>
+                <p>Điện thoại: 0123 456 789</p>
 
-            <p>Điện thoại: 0123 456 789</p>
+                <p>Địa chỉ: Thành phố Hồ Chí Minh</p>
 
-            <p>Địa chỉ: Thành phố Hồ Chí Minh</p>
+                <nav aria-label="Điều hướng cuối trang">
 
-            <nav aria-label="Điều hướng cuối trang">
+                    <ul>
+                        <li><a href="#">Chính sách bảo mật</a></li>
+                        <li><a href="#">Điều khoản sử dụng</a></li>
+                        <li><a href="#">Liên hệ</a></li>
+                    </ul>
 
-                <ul>
-                    <li><a href="#">Chính sách bảo mật</a></li>
-                    <li><a href="#">Điều khoản sử dụng</a></li>
-                    <li><a href="#">Liên hệ</a></li>
-                </ul>
-
-            </nav>
-
+                </nav>
+            </div>
         </section>
 
     </footer>
