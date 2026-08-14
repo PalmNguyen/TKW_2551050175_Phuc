@@ -1,63 +1,106 @@
 @import "tailwindcss";
 
+/*Dark mode*/
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme{
 
-    /* Màu thương hiệu*/
-    --color-brand-100: #E0E7FF;
-    --color-brand-300: #A5B4FC;
-    --color-brand-500: #6366F1;
-    --color-brand-600: #4F46E5;
-    --color-brand-700: #4338CA;
+    /* Màu thương hiệu chính*/
+    --color-brand-50:  #f0f9f3;
+    --color-brand-100: #dbf0e1;
+    --color-brand-500: #389161;
+    --color-brand-600: #27744c;
+    --color-brand-700: #1f5d3e; 
+    --color-brand-900: #173d2b;
 
     /* Màu nhấn */
-    --color-accent-100: #FEE2E2;
-    --color-accent-300: #FCA5A5;
-    --color-accent-500: #F59E0B;
-    --color-accent-600: #DC2626;
-    --color-accent-700: #B91C1C;
+    --color-accent-300: #ceaf76;
+    --color-accent-400: #c59d5f;
+    --color-accent-500: #b08042;
 
-    /* Màu chữ */
-    --color-ink-300: #D4D4D8;
-    --color-ink-500: #71717A;
-    --color-ink-700: #3F3F46;
-    --color-ink-900: #18181B;
+    /* Chữ và nền (Mỗi vai trò có 1 cặp token sáng/ tối) */
+    --color-ink:         #0e1b18;
+    --color-ink-invert:   #f8fafc;
 
-    --color-muted-300: #D4D4D8;
-    --color-muted-400: #A1A1AA;
-    --color-muted-500: #71717A;
-    --color-muted-600: #52525B;
+    --color-muted:        #5a6e67;
+    --color-muted-invert: #94a3b8;
 
-   --color-line-100: #F4F4F5;
-    --color-line-200: #E4E4E7;
-    --color-line-300: #D4D4D8;
-    --color-line-700: #3F3F46;
+    --color-line:         #e0e7e4;
+    --color-line-invert:  #223a33;
 
-    --color-surface-50:  #FAFAFA;
-    --color-surface-100: #F4F4F5;
-    --color-surface-200: #E4E4E7;
-    --color-surface-900: #18181B;
-    --color-surface-950: #09090B;
+    --color-surface:      #ffffff;
+    --color-surface-alt:  #f4f7f5;
+
+    --color-surface-dark:     #0b1613;
+    --color-surface-dark-alt: #132521;
 
     /* Font chữ */  
-    --font-display: "Sora", system-ui, sans-serif;
+    --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
     --font-body: "Inter", system-ui, sans-serif;
 
     /* Bo góc */
     --radius-card: 0.875rem;
-    --radius-pill: 0.5rem;
+    --radius-pill: 999px;
+}
 
-    /* Heading */
-    --text-h1: 48px;
-    --text-h2: 36px;
-    --text-h3: 28px;
+@layer base {
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 5rem;   /* chừa chỗ cho navbar dính */
+    }
 
-    /* Body */
-    --text-lg: 20px;
-    --text-base: 16px;
-    --text-sm: 14px;
-    --text-xs: 12px; 
+    body {
+      @apply bg-surface text-ink font-body antialiased;
+    }
 
-    /* Padding dọc section */
-    --spacing-section: 96px;
-  
+    h1, h2, h3 {
+      @apply font-display tracking-tight;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand-600;
+  }
+}
+
+@layer components {
+    /* Container chuẩn của mọi section, dùng cho toàn bộ trang */
+  .section {
+    @apply mx-auto w-full max-w-6xl px-5 py-20 lg:py-28;
+  }
+
+  /* Dòng chữ nhỏ in hoa nằm trên mỗi tiêu đề section */
+  .eyebrow {
+    @apply font-display text-xs font-semibold uppercase tracking-[0.18em] text-brand-600;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-pill px-5 py-2.5
+           text-sm font-semibold transition-colors duration-150
+           disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary { @apply bg-brand-600 text-white hover:bg-brand-700; }
+  .btn-ghost   { @apply border border-line text-ink hover:bg-surface-alt; }
+  .btn-lg      { @apply px-7 py-3.5 text-base; }
+
+  /* Thẻ dùng chung — buổi 2 dùng cho tính năng và bảng giá */
+  .card {
+    @apply rounded-card border border-line bg-surface p-6;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1.5 rounded-pill px-3 py-1 text-xs font-semibold;
+  }
+
+  .ticket {
+    @apply relative rounded-card border border-line bg-surface p-6 shadow-xl;
+  }
+  .ticket::after {
+    content: "";
+    @apply absolute inset-x-0 -bottom-2 h-4;
+    background-image: radial-gradient(
+      circle at 6px 0, transparent 6px, var(--color-surface) 6px
+    );
+    background-size: 12px 12px;
+    background-repeat: repeat-x;
+  }
 }
