@@ -64,7 +64,7 @@ Chọn màu:
 
 ## 🚀 5. Link Deploy Dự Án
 
-* **URL truy cập:** [Điền link GitHub Pages của bạn vào đây, ví dụ: https://phuc-tkw.github.io/cuemanager/]
+* **URL truy cập: [palmnguyen.github.io/TKW_2551050175_Phuc](https://palmnguyen.github.io/TKW_2551050175_Phuc/)**
 
 ## ⏳ 7. Sẽ làm lại nếu có thêm thời gian
 
