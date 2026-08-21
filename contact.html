@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liên hệ & Tư vấn — CueManager</title>
+  <link rel="stylesheet" href="./dist/output.css" />
+</head>
+<body class="bg-surface text-ink antialiased">
+  <header class="border-b border-line py-4">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-5">
+      <a href="./index.html" class="font-display font-bold text-xl">CueManager</a>
+      <a href="./index.html" class="text-sm font-medium hover:text-brand-600">← Quay lại trang chủ</a>
+    </div>
+  </header>
+
+  <main class="section max-w-2xl">
+    <h1 class="text-3xl font-extrabold">Đăng ký tư vấn & Trải nghiệm miễn phí</h1>
+    <p class="mt-2 text-muted">Điền thông tin bên dưới, kỹ thuật viên sẽ liên hệ cấu hình sơ đồ bàn cho CLB của bạn trong 2 giờ.</p>
+
+    <form class="mt-8 space-y-6 card" action="#" method="POST">
+      <!-- 1. Họ và tên -->
+      <div>
+        <label class="field-label" for="ho-ten">
+          Họ và tên chủ quán <span class="text-red-600" aria-hidden="true">*</span>
+        </label>
+        <input class="field-input" id="ho-ten" name="hoTen" type="text" required placeholder="Nguyễn Văn A" />
+      </div>
+
+      <!-- 2. Số điện thoại -->
+      <div>
+        <label class="field-label" for="dien-thoai">
+          Số điện thoại <span class="text-red-600" aria-hidden="true">*</span>
+        </label>
+        <input class="field-input" id="dien-thoai" name="dienThoai" type="tel" required
+               pattern="0[0-9]{9}" autocomplete="tel" inputmode="numeric"
+               aria-describedby="dien-thoai-hint dien-thoai-error" placeholder="0901234567" />
+        <p class="mt-1.5 text-xs text-muted" id="dien-thoai-hint">Chúng tôi sẽ gọi xác nhận qua số này, không nhắn tin quảng cáo.</p>
+        <p class="field-error text-xs text-red-600 mt-1" id="dien-thoai-error" role="alert"></p>
+      </div>
+
+      <!-- 3. Email -->
+      <div>
+        <label class="field-label" for="email">Email tiếp nhận báo cáo</label>
+        <input class="field-input" id="email" name="email" type="email" placeholder="quanbida@gmail.com" />
+      </div>
+
+      <!-- 4. Số lượng bàn -->
+      <div>
+        <label class="field-label" for="so-ban">Quy mô CLB của bạn</label>
+        <select class="field-input" id="so-ban" name="soBan">
+          <option value="duoi-8">Dưới 8 bàn (Quán nhỏ)</option>
+          <option value="8-20">Từ 8 - 20 bàn (CLB Vừa)</option>
+          <option value="tren-20">Trên 20 bàn (Chuỗi CLB)</option>
+        </select>
+      </div>
+
+      <!-- 5. Ghi chú thêm -->
+      <div>
+        <label class="field-label" for="ghi-chu">Mô hình kinh doanh hiện tại</label>
+        <textarea class="field-input" id="ghi-chu" name="ghiChu" rows="3" placeholder="Ví dụ: Quán có 10 bàn Pool, 4 bàn 3 Băng, có bán đồ ăn..."></textarea>
+      </div>
+
+      <!-- 6. Đồng ý điều khoản -->
+      <div class="flex items-center gap-2">
+        <input type="checkbox" id="dong-y" name="dongY" required class="h-4 w-4 rounded border-line text-brand-600 focus:ring-brand-600" />
+        <label for="dong-y" class="text-xs text-muted">Tôi đồng ý nhận cuộc gọi tư vấn cấu hình từ CueManager.</label>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-lg w-full">Gửi thông tin đăng ký</button>
+    </form>
+  </main>
+</body>
+</html>
