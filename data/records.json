@@ -1,0 +1,272 @@
+[
+  {
+    "id": "CM-1307-101",
+    "customer": "Lê Văn Tuấn",
+    "service": "Bàn Carom 3 băng",
+    "status": "dang-choi",
+    "duration": 66,
+    "amount": 66000,
+    "date": "2026-07-13"
+  },
+  {
+    "id": "CM-1807-102",
+    "customer": "Nguyễn Thị Thảo",
+    "service": "Bàn Pool VIP",
+    "status": "da-chot-bill",
+    "duration": 238,
+    "amount": 238000,
+    "date": "2026-07-18"
+  },
+  {
+    "id": "CM-1707-103",
+    "customer": "Trần Thu Hường",
+    "service": "Bàn Pool Thường",
+    "status": "dang-choi",
+    "duration": 42,
+    "amount": 42000,
+    "date": "2026-07-17"
+  },
+  {
+    "id": "CM-1407-104",
+    "customer": "Nguyễn Thị Thảo",
+    "service": "Bàn Pool VIP",
+    "status": "da-chot-bill",
+    "duration": 139,
+    "amount": 139000,
+    "date": "2026-07-14"
+  },
+  {
+    "id": "CM-1407-105",
+    "customer": "Phạm Văn Bảy",
+    "service": "Bàn Pool VIP",
+    "status": "da-thanh-toan",
+    "duration": 169,
+    "amount": 169000,
+    "date": "2026-07-14"
+  },
+  {
+    "id": "CM-2107-106",
+    "customer": "Lê Văn Tuấn",
+    "service": "Bàn Pool VIP",
+    "status": "da-thanh-toan",
+    "duration": 85,
+    "amount": 85000,
+    "date": "2026-07-21"
+  },
+  {
+    "id": "CM-1907-107",
+    "customer": "Đinh Thị Lành",
+    "service": "Bàn Pool VIP",
+    "status": "dang-choi",
+    "duration": 175,
+    "amount": 175000,
+    "date": "2026-07-19"
+  },
+  {
+    "id": "CM-1807-108",
+    "customer": "Hoàng Tiến Dũng",
+    "service": "Bàn Snooker",
+    "status": "da-chot-bill",
+    "duration": 39,
+    "amount": 39000,
+    "date": "2026-07-18"
+  },
+  {
+    "id": "CM-1807-109",
+    "customer": "Nguyễn Thị Thảo",
+    "service": "Bàn Carom Libre",
+    "status": "da-thanh-toan",
+    "duration": 64,
+    "amount": 64000,
+    "date": "2026-07-18"
+  },
+  {
+    "id": "CM-2207-110",
+    "customer": "Hoàng Tiến Dũng",
+    "service": "Bàn Carom 3 băng",
+    "status": "dang-choi",
+    "duration": 171,
+    "amount": 171000,
+    "date": "2026-07-22"
+  },
+  {
+    "id": "CM-2107-111",
+    "customer": "Trần Thu Hường",
+    "service": "Bàn Pool Thường",
+    "status": "da-chot-bill",
+    "duration": 174,
+    "amount": 174000,
+    "date": "2026-07-21"
+  },
+  {
+    "id": "CM-2307-112",
+    "customer": "Nguyễn Thị Thảo",
+    "service": "Bàn Pool VIP",
+    "status": "da-thanh-toan",
+    "duration": 168,
+    "amount": 168000,
+    "date": "2026-07-23"
+  },
+  {
+    "id": "CM-0707-113",
+    "customer": "Võ Văn Chín",
+    "service": "Bàn Pool VIP",
+    "status": "da-thanh-toan",
+    "duration": 186,
+    "amount": 186000,
+    "date": "2026-07-07"
+  },
+  {
+    "id": "CM-1107-114",
+    "customer": "Võ Văn Chín",
+    "service": "Bàn Carom Libre",
+    "status": "da-thanh-toan",
+    "duration": 226,
+    "amount": 226000,
+    "date": "2026-07-11"
+  },
+  {
+    "id": "CM-1007-115",
+    "customer": "Trần Thu Hường",
+    "service": "Bàn Carom Libre",
+    "status": "da-chot-bill",
+    "duration": 120,
+    "amount": 120000,
+    "date": "2026-07-10"
+  },
+  {
+    "id": "CM-0807-116",
+    "customer": "Nguyễn Thị Thảo",
+    "service": "Phòng Private",
+    "status": "da-thanh-toan",
+    "duration": 227,
+    "amount": 227000,
+    "date": "2026-07-08"
+  },
+  {
+    "id": "CM-1607-117",
+    "customer": "Ngô Trọng Nghĩa",
+    "service": "Bàn Carom 3 băng",
+    "status": "da-thanh-toan",
+    "duration": 162,
+    "amount": 162000,
+    "date": "2026-07-16"
+  },
+  {
+    "id": "CM-0307-118",
+    "customer": "Nguyễn Thị Thảo",
+    "service": "Bàn Carom 3 băng",
+    "status": "da-thanh-toan",
+    "duration": 183,
+    "amount": 183000,
+    "date": "2026-07-03"
+  },
+  {
+    "id": "CM-2507-119",
+    "customer": "Ngô Trọng Nghĩa",
+    "service": "Bàn Carom Libre",
+    "status": "da-chot-bill",
+    "duration": 70,
+    "amount": 70000,
+    "date": "2026-07-25"
+  },
+  {
+    "id": "CM-0207-120",
+    "customer": "Lê Văn Tuấn",
+    "service": "Bàn Carom Libre",
+    "status": "dang-choi",
+    "duration": 135,
+    "amount": 135000,
+    "date": "2026-07-02"
+  },
+  {
+    "id": "CM-2607-121",
+    "customer": "Ngô Trọng Nghĩa",
+    "service": "Bàn Pool Thường",
+    "status": "da-chot-bill",
+    "duration": 174,
+    "amount": 174000,
+    "date": "2026-07-26"
+  },
+  {
+    "id": "CM-2007-122",
+    "customer": "Võ Văn Chín",
+    "service": "Phòng Private",
+    "status": "da-thanh-toan",
+    "duration": 117,
+    "amount": 117000,
+    "date": "2026-07-20"
+  },
+  {
+    "id": "CM-0307-123",
+    "customer": "Lý Minh Trí",
+    "service": "Bàn Carom Libre",
+    "status": "da-thanh-toan",
+    "duration": 45,
+    "amount": 45000,
+    "date": "2026-07-03"
+  },
+  {
+    "id": "CM-0307-124",
+    "customer": "Phạm Văn Bảy",
+    "service": "Phòng Private",
+    "status": "da-chot-bill",
+    "duration": 198,
+    "amount": 198000,
+    "date": "2026-07-03"
+  },
+  {
+    "id": "CM-2207-125",
+    "customer": "Võ Văn Chín",
+    "service": "Phòng Private",
+    "status": "da-chot-bill",
+    "duration": 175,
+    "amount": 175000,
+    "date": "2026-07-22"
+  },
+  {
+    "id": "CM-2207-126",
+    "customer": "Ngô Trọng Nghĩa",
+    "service": "Phòng Private",
+    "status": "dang-choi",
+    "duration": 126,
+    "amount": 126000,
+    "date": "2026-07-22"
+  },
+  {
+    "id": "CM-0607-127",
+    "customer": "Bùi Thị Ba",
+    "service": "Bàn Carom Libre",
+    "status": "dang-choi",
+    "duration": 118,
+    "amount": 118000,
+    "date": "2026-07-06"
+  },
+  {
+    "id": "CM-0707-128",
+    "customer": "Lý Minh Trí",
+    "service": "Bàn Carom Libre",
+    "status": "da-chot-bill",
+    "duration": 43,
+    "amount": 43000,
+    "date": "2026-07-07"
+  },
+  {
+    "id": "CM-1307-129",
+    "customer": "Đinh Thị Lành",
+    "service": "Phòng Private",
+    "status": "da-thanh-toan",
+    "duration": 91,
+    "amount": 91000,
+    "date": "2026-07-13"
+  },
+  {
+    "id": "CM-1507-130",
+    "customer": "Đinh Thị Lành",
+    "service": "Bàn Pool VIP",
+    "status": "da-thanh-toan",
+    "duration": 70,
+    "amount": 70000,
+    "date": "2026-07-15"
+  }
+]
