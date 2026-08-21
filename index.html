@@ -14,9 +14,9 @@
   <link rel="stylesheet" href="./dist/output.css" />
 </head>
 
-<body>
+<body class="bg-surface text-ink antialiased">
 
-  <!-- Link bỏ qua điều hướng: chỉ hiện khi nhấn Tab -->
+  <!-- Link bỏ qua điều hướng: dành cho Accessiblity -->
   <a href="#main"
      class="btn btn-primary sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50">
     Bỏ qua đến nội dung chính
@@ -32,24 +32,24 @@
 
       <!-- Logo -->
       <a href="./index.html" class="flex items-center gap-2.5">
-        <span class="grid h-9 w-9 place-items-center rounded-lg bg-brand-600 
-                     font-display text-lg font-extrabold text-white">C</span>
+        <span class="grid h-9 w-9 place-items-center rounded-lg bg-brand-600 font-display text-lg font-extrabold text-white">C</span>
         <span class="font-display text-xl font-extrabold">CueManager</span>
       </a>
 
-      <!-- Menu desktop (Đang ẩn - Buổi 3 sẽ thiết kế phần mobile) -->
+      <!-- Menu desktop -->
       <ul class="hidden items-center gap-8 text-sm font-medium lg:flex">
-        <li><a href="#tinh-nang" class="hover:text-brand-600">Tính năng</a></li>
-        <li><a href="#cach-hoat-dong" class="hover:text-brand-600">Cách hoạt động</a></li>
-        <li><a href="#bang-gia" class="hover:text-brand-600">Bảng giá</a></li>
-        <li><a href="#cau-hoi" class="hover:text-brand-600">Câu hỏi</a></li>
+        <li><a href="#tinh-nang" class="hover:text-brand-600 transition-colors">Tính năng</a></li>
+        <li><a href="#cach-hoat-dong" class="hover:text-brand-600 transition-colors">Cách hoạt động</a></li>
+        <li><a href="./pricing.html" class="hover:text-brand-600 transition-colors">Bảng giá</a></li>
+        <li><a href="#cau-hoi" class="hover:text-brand-600 transition-colors">Câu hỏi</a></li>
+        <li><a href="./contact.html" class="hover:text-brand-600 transition-colors">Liên hệ</a></li>
       </ul>
 
       <div class="flex items-center gap-2">
         <a href="#cta" class="btn btn-primary hidden lg:inline-flex">Dùng thử 14 ngày</a>
 
         <button type="button" 
-                class="grid h-10 w-10 place-items-center rounded-pill border border-line lg:hidden" 
+                class="grid h-10 w-10 place-items-center rounded-xl border border-line lg:hidden" 
                 aria-expanded="false" aria-controls="nav-mobile" aria-label="Mở menu">
           <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
                stroke-width="2" stroke-linecap="round" aria-hidden="true">
@@ -59,13 +59,14 @@
       </div>
     </nav>
 
-    <!-- Menu mobile (khung có sẵn - chưa thiết kế - buổi 4 hoàn thiện)-->
+    <!-- Menu mobile -->
     <div id="nav-mobile" class="hidden border-t border-line px-5 pb-6 pt-4 lg:hidden">
       <ul class="flex flex-col gap-1 text-base font-medium">
         <li><a href="#tinh-nang" class="block rounded-lg px-3 py-2.5 hover:bg-surface-alt">Tính năng</a></li>
         <li><a href="#cach-hoat-dong" class="block rounded-lg px-3 py-2.5 hover:bg-surface-alt">Cách hoạt động</a></li>
-        <li><a href="#bang-gia" class="block rounded-lg px-3 py-2.5 hover:bg-surface-alt">Bảng giá</a></li>
+        <li><a href="./pricing.html" class="block rounded-lg px-3 py-2.5 hover:bg-surface-alt">Bảng giá</a></li>
         <li><a href="#cau-hoi" class="block rounded-lg px-3 py-2.5 hover:bg-surface-alt">Câu hỏi</a></li>
+        <li><a href="./contact.html" class="block rounded-lg px-3 py-2.5 hover:bg-surface-alt">Liên hệ</a></li>
       </ul>
       <a href="#cta" class="btn btn-primary btn-lg mt-4 w-full">Dùng thử 14 ngày</a>
     </div>
@@ -75,17 +76,14 @@
   <main id="main">
 
     <!-- ============================================================
-         2. HERO (1 thẻ h1 duy nhất, mô phỏng phiếu tính tiền)
-         Lưới 2 cột - viết MOBILE trước
-         Mặc định 1 cột -> từ lg trở lên -> 2 cột
+         2. HERO (1 thẻ h1 duy nhất)
          ============================================================ -->
-    <section class="section grid items-center gap-14x lg:grid-cols-2 lg:gap-16" 
+    <section class="section grid items-center gap-14 lg:grid-cols-2 lg:gap-16" 
              aria-labelledby="hero-title">
 
       <div>
         <p class="eyebrow">Dành cho CLB Billiards</p>
 
-        <!-- Thẻ h1 duy nhất trên trang -->
         <h1 id="hero-title" class="mt-4 text-4xl font-extrabold leading-[1.1] sm:text-5xl lg:text-6xl">
           Mở bàn cực nhanh.<br />
           Báo cáo cực chuẩn.
@@ -106,7 +104,7 @@
         </p>
       </div>
 
-      <!-- Khối mô phỏng: Phiếu tính tiền giờ bàn bida -->
+      <!-- Khối mô phỏng Phiếu tính tiền -->
       <div class="ticket mx-auto w-full max-w-sm">
         <div class="flex items-start justify-between">
           <div>
@@ -147,48 +145,61 @@
 
 
     <!-- ============================================================
-         3. DẢI KHÁCH HÀNG
+         3. DẢI KHÁCH HÀNG (Dùng Flexbox Wrap)
          ============================================================ -->
-    <section aria-labelledby="doitac-title">
-      <div>
-        <h2 id="doitac-title">Được tin dùng tại hơn 150 CLB Billiards toàn quốc</h2>
-        <ul >
-          <li>Bida Top Club</li>
-          <li>Thế Giới Billiards</li>
-          <li>Carom 3 Băng Hội</li>
-          <li>Phăng VIP Lounge</li>
-          <li>Sài Gòn Pool Station</li>
-        </ul>
-      </div>
+    <section class="section text-center" aria-labelledby="doitac-title">
+      <h2 id="doitac-title" class="text-sm font-semibold text-muted uppercase tracking-wider">
+        Được tin dùng tại hơn 150 CLB Billiards toàn quốc
+      </h2>
+      <ul class="mt-8 flex flex-wrap items-center justify-center gap-x-12 gap-y-6 font-display font-bold text-lg text-muted">
+        <li>Bida Top Club</li>
+        <li>Thế Giới Billiards</li>
+        <li>Carom 3 Băng Hội</li>
+        <li>Phăng VIP Lounge</li>
+        <li>Sài Gòn Pool Station</li>
+      </ul>
     </section>
 
 
     <!-- ============================================================
-         4. TÍNH NĂNG
+         4. TÍNH NĂNG (Dùng Grid Responsive)
          ============================================================ -->
-    <section id="tinh-nang" aria-labelledby="tinh-nang-title">
-      <div>
+    <section id="tinh-nang" class="section" aria-labelledby="tinh-nang-title">
+      <div class="max-w-2xl">
         <p class="eyebrow">Tính năng</p>
-        <h2 id="tinh-nang-title">Quản lý nhẹ tênh, chống thất thoát</h2>
-        <p>Phần mềm thiết kế riêng cho đặc thù quán bida. Thao tác nhanh cho thu ngân, số liệu minh bạch cho chủ quán.</p>
+        <h2 id="tinh-nang-title" class="mt-2 text-3xl font-bold sm:text-4xl">Quản lý nhẹ tênh, chống thất thoát</h2>
+        <p class="mt-4 text-muted text-lg">Phần mềm thiết kế riêng cho đặc thù quán bida. Thao tác nhanh cho thu ngân, số liệu minh bạch cho chủ quán.</p>
       </div>
 
-      <ul>
-        <li>
-          <!-- Thêm icon svg (nhớ aria-hidden="true" vì icon chỉ để trang trí) -->
-           <h3>Mở bàn & Chuyển bàn 1 giây</h3>
-           <p>Chuyển khách từ bàn thường sang bàn VIP không ngắt quãng. 
-            Tiền giờ được tự động nối tiếp chuẩn đến từng phút, không thất thoát 1 giây.</p>
+      <ul class="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        <li class="card">
+          <span class="grid h-11 w-11 place-items-center rounded-lg bg-brand-50 text-brand-600">
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+            </svg>
+          </span>
+          <h3 class="mt-5 text-xl font-bold">Mở bàn & Chuyển bàn 1 giây</h3>
+          <p class="mt-2 text-muted">Chuyển khách từ bàn thường sang bàn VIP không ngắt quãng. Tiền giờ được tự động nối tiếp chuẩn đến từng phút, không thất thoát 1 giây.</p>
         </li>
 
-        <li>
-          <h3>Quản lý F&B tại bàn</h3>
-          <p>Khách gọi nước, gọi mồi nhậu, lấy bao thuốc sẽ tự động trừ thẳng vào kho và gộp chung vào bill bàn. Không lo nhớ nhớ quên quên.</p>
+        <li class="card">
+          <span class="grid h-11 w-11 place-items-center rounded-lg bg-brand-50 text-brand-600">
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+            </svg>
+          </span>
+          <h3 class="mt-5 text-xl font-bold">Quản lý F&B tại bàn</h3>
+          <p class="mt-2 text-muted">Khách gọi nước, gọi mồi nhậu, lấy bao thuốc sẽ tự động trừ thẳng vào kho và gộp chung vào bill bàn. Không lo nhớ nhớ quên quên.</p>
         </li>
 
-        <li>
-          <h3>Quản lý tiền hoa hồng Caddie</h3>
-          <p>Ghi nhận số tour nhân viên xếp bi (Caddie) chạy bàn theo ca. Tự động tính phần trăm hoa hồng cuối ca rõ ràng, minh bạch.</p>
+        <li class="card">
+          <span class="grid h-11 w-11 place-items-center rounded-lg bg-brand-50 text-brand-600">
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+            </svg>
+          </span>
+          <h3 class="mt-5 text-xl font-bold">Quản lý tiền hoa hồng Caddie</h3>
+          <p class="mt-2 text-muted">Ghi nhận số tour nhân viên xếp bi (Caddie) chạy bàn theo ca. Tự động tính phần trăm hoa hồng cuối ca rõ ràng, minh bạch.</p>
         </li>
       </ul>
     </section>
@@ -197,97 +208,106 @@
     <!-- ============================================================
          5. CÁCH HOẠT ĐỘNG (Dùng <ol>)
          ============================================================ -->
-    <section id="cach-hoat-dong" aria-labelledby="cach-title">
-      <div>
+    <section id="cach-hoat-dong" class="section border-t border-line" aria-labelledby="cach-title">
+      <div class="max-w-2xl">
         <p class="eyebrow">Cách hoạt động</p>
-        <h2 id="cach-title">Chu trình phục vụ khép kín từ lúc khách tới đến lúc tính tiền</h2>
+        <h2 id="cach-title" class="mt-2 text-3xl font-bold sm:text-4xl">Chu trình phục vụ khép kín từ lúc khách tới đến lúc tính tiền</h2>
       </div>
 
-      <ol>
-        <li>
-          <h3>Khách vào nhận bàn</h3>
-          <p>Thu ngân chọn bàn trống trên sơ đồ phòng, hệ thống tự động chốt giờ bắt đầu khớp với loại bàn khách yêu cầu.</p>
+      <ol class="mt-12 grid gap-8 sm:grid-cols-3">
+        <li class="card relative">
+          <span class="font-display text-4xl font-extrabold text-brand-600/30">01</span>
+          <h3 class="mt-2 text-lg font-bold">Khách vào nhận bàn</h3>
+          <p class="mt-2 text-sm text-muted">Thu ngân chọn bàn trống trên sơ đồ phòng, hệ thống tự động chốt giờ bắt đầu khớp với loại bàn khách yêu cầu.</p>
         </li>
 
-        <li>
-          <h3>Phục vụ trong lúc chơi</h3>
-          <p>Nhân viên order nước ngọt, đồ ăn trực tiếp qua máy tính bảng. Hệ thống trừ kho nguyên liệu ngay lập tức.</p>
+        <li class="card relative">
+          <span class="font-display text-4xl font-extrabold text-brand-600/30">02</span>
+          <h3 class="mt-2 text-lg font-bold">Phục vụ trong lúc chơi</h3>
+          <p class="mt-2 text-sm text-muted">Nhân viên order nước ngọt, đồ ăn trực tiếp qua máy tính bảng. Hệ thống trừ kho nguyên liệu ngay lập tức.</p>
         </li>
 
-        <li>
-          <h3>Chốt Bill & Trả bàn</h3>
-          <p>Khách báo nghỉ, bàn tự động dừng tính giờ. 
-            In hóa đơn tích hợp QR Code ngân hàng. 
-            Tiền thu vào ca, bàn chuyển sang trạng thái chờ dọn.</p>
+        <li class="card relative">
+          <span class="font-display text-4xl font-extrabold text-brand-600/30">03</span>
+          <h3 class="mt-2 text-lg font-bold">Chốt Bill & Trả bàn</h3>
+          <p class="mt-2 text-sm text-muted">Khách báo nghỉ, bàn tự động dừng tính giờ. In hóa đơn tích hợp QR Code ngân hàng. Tiền thu vào ca, bàn chuyển trạng thái dọn.</p>
         </li>
       </ol>
     </section>
 
 
     <!-- ============================================================
-         6. SỐ LIỆU (<dl> order-2)
+         6. SỐ LIỆU (Dùng <dl> kèm order-2 đảo thứ tự)
          ============================================================ -->
-    <section aria-labelledby="solieu-title">
+    <section class="section border-y border-line bg-surface-alt" aria-labelledby="solieu-title">
       <h2 id="solieu-title" class="sr-only">Số liệu chứng minh hiệu quả</h2>
-      <dl>
-        <div>
-          <dt>Cơ sở đang sử dụng</dt>
-          <dd>150+</dd>
+      <dl class="grid gap-8 sm:grid-cols-3 text-center divide-y sm:divide-y-0 sm:divide-x divide-line">
+        <div class="flex flex-col items-center pt-4 sm:pt-0">
+          <dt class="order-2 mt-2 text-sm font-medium text-muted">Cơ sở đang sử dụng</dt>
+          <dd class="order-1 font-display text-4xl font-extrabold text-brand-600">150+</dd>
         </div>
 
-        <div>
-          <dt>Lượt mở bàn mỗi tháng</dt>
-          <dd>800K</dd>
+        <div class="flex flex-col items-center pt-4 sm:pt-0">
+          <dt class="order-2 mt-2 text-sm font-medium text-muted">Lượt mở bàn mỗi tháng</dt>
+          <dd class="order-1 font-display text-4xl font-extrabold text-brand-600">800K</dd>
         </div>
 
-        <div>
-          <dt>Thời gian bàn giao ca</dt>
-          <dd>5 phút</dd>
+        <div class="flex flex-col items-center pt-4 sm:pt-0">
+          <dt class="order-2 mt-2 text-sm font-medium text-muted">Thời gian bàn giao ca</dt>
+          <dd class="order-1 font-display text-4xl font-extrabold text-brand-600">5 phút</dd>
         </div>
       </dl>
     </section>
 
 
     <!-- ============================================================
-         7. CẢM NHẬN
+         7. CẢM NHẬN (Thẻ <figure> / <blockquote> / <cite>)
          ============================================================ -->
-    <section aria-labelledby="camnhan-title">
-      <h2 id="camnhan-title">Chủ quán đánh giá</h2>
+    <section class="section" aria-labelledby="camnhan-title">
+      <div class="text-center max-w-xl mx-auto">
+        <p class="eyebrow">Đánh giá thực tế</p>
+        <h2 id="camnhan-title" class="mt-2 text-3xl font-bold">Chủ quán đánh giá về CueManager</h2>
+      </div>
 
-      <ul>
-        <li>
-          <figure>
-            <blockquote>
-              Hồi xưa xài phần mềm chung chung, mỗi lần khách chuyển từ bàn Pool sang bàn VIP 3 Băng là tính giờ loạn xạ. 
-              Giờ thao tác trên CueManager nhàn tênh, một chạm là xong.
+      <ul class="mt-12 grid gap-6 lg:grid-cols-3">
+        <li class="card flex flex-col justify-between">
+          <figure class="flex flex-col justify-between h-full">
+            <blockquote class="text-muted leading-relaxed">
+              "Hồi xưa xài phần mềm chung chung, mỗi lần khách chuyển từ bàn Pool sang bàn VIP 3 Băng là tính giờ loạn xạ. Giờ thao tác trên CueManager nhàn tênh, một chạm là xong."
             </blockquote>
-            <figcaption>
-              <span>Anh Tuấn Minh</span>
-              <cite>Sài Gòn Pool Station, Quận 10</cite>
+            <figcaption class="mt-6 border-t border-line pt-4 flex items-center gap-3">
+              <div>
+                <span class="block font-bold text-sm">Anh Tuấn Minh</span>
+                <cite class="block text-xs text-muted not-italic">Sài Gòn Pool Station, Quận 10</cite>
+              </div>
             </figcaption>
           </figure>
         </li>
-        <li>
-          <figure>
-            <blockquote>
-              Vấn đề nhức nhối nhất là tính tiền cho nhân viên xếp bi (Caddie) đã được giải quyết triệt để. 
-              Cuối ngày chốt ca là biết ngay thu ngân giữ bao nhiêu, trả hoa hồng bao nhiêu.
+
+        <li class="card flex flex-col justify-between">
+          <figure class="flex flex-col justify-between h-full">
+            <blockquote class="text-muted leading-relaxed">
+              "Vấn đề nhức nhối nhất là tính tiền cho nhân viên xếp bi (Caddie) đã được giải quyết triệt để. Cuối ngày chốt ca là biết ngay thu ngân giữ bao nhiêu, trả hoa hồng bao nhiêu."
             </blockquote>
-            <figcaption>
-              <span>Chị Hoàng Yến</span>
-              <cite>Carom 3 Băng Hội, Bình Thạnh</cite>
+            <figcaption class="mt-6 border-t border-line pt-4 flex items-center gap-3">
+              <div>
+                <span class="block font-bold text-sm">Chị Hoàng Yến</span>
+                <cite class="block text-xs text-muted not-italic">Carom 3 Băng Hội, Bình Thạnh</cite>
+              </div>
             </figcaption>
           </figure>
         </li>
-        <li>
-          <figure>
-            <blockquote>
-              Từ lúc xài tới giờ tôi không lo nhân viên gọi đồ ăn uống mà quên không nhập bill nữa. 
-              Hệ thống trừ kho nước ngọt chuẩn xác, đối soát cuối tháng nhàn.
+
+        <li class="card flex flex-col justify-between">
+          <figure class="flex flex-col justify-between h-full">
+            <blockquote class="text-muted leading-relaxed">
+              "Từ lúc xài tới giờ tôi không lo nhân viên gọi đồ ăn uống mà quên không nhập bill nữa. Hệ thống trừ kho nước ngọt chuẩn xác, đối soát cuối tháng nhàn."
             </blockquote>
-            <figcaption>
-              <span>Anh Hoàng Kha</span>
-              <cite>Bida Top Club, Quận 5</cite>
+            <figcaption class="mt-6 border-t border-line pt-4 flex items-center gap-3">
+              <div>
+                <span class="block font-bold text-sm">Anh Hoàng Kha</span>
+                <cite class="block text-xs text-muted not-italic">Bida Top Club, Quận 5</cite>
+              </div>
             </figcaption>
           </figure>
         </li>
@@ -296,53 +316,61 @@
 
 
     <!-- ============================================================
-         8. BẢNG GIÁ (3 thẻ cao bằng nhau)
+         8. BẢNG GIÁ (3 thẻ cao bằng nhau dùng flex flex-col + mt-auto)
          ============================================================ -->
-
-    <section id="bang-gia" aria-labelledby="gia-title">
-      <div>
+    <section id="bang-gia" class="section border-t border-line" aria-labelledby="gia-title">
+      <div class="text-center max-w-xl mx-auto">
         <p class="eyebrow">Bảng giá minh bạch</p>
-        <h2 id="gia-title">Chọn gói phù hợp với quy mô CLB</h2>
-        <p>Không phí ẩn, không giới hạn tính năng cốt lõi. Nâng cấp bất cứ lúc nào.</p>
+        <h2 id="gia-title" class="mt-2 text-3xl font-bold">Chọn gói phù hợp với quy mô CLB</h2>
+        <p class="mt-2 text-muted">Không phí ẩn, không giới hạn tính năng cốt lõi. Nâng cấp bất cứ lúc nào.</p>
       </div>
 
-      <ul>
-        <li>
-          <h3>Gói Quán Nhỏ</h3>
-          <p>Phù hợp quán bida cỏ, dưới 8 bàn.</p>
-          <p>390.000 ₫<span>/tháng</span></p>
-          <ul>
-            <li>Quản lý dưới 8 bàn chơi</li>
-            <li>2 tài khoản thu ngân</li>
-            <li>Quản lý F&B cơ bản</li>
-          </ul>
-          <a href="#cta">Chọn gói này</a>
+      <ul class="mt-12 grid items-stretch gap-8 lg:grid-cols-3">
+        <!-- Gói 1 -->
+        <li class="card flex h-full flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-bold">Gói Quán Nhỏ</h3>
+            <p class="mt-1 text-xs text-muted">Phù hợp quán bida cỏ, dưới 8 bàn.</p>
+            <p class="mt-6 font-display text-4xl font-extrabold">390.000 ₫<span class="text-sm font-normal text-muted">/tháng</span></p>
+            <ul class="mt-6 space-y-3 text-sm text-muted border-t border-line pt-6">
+              <li class="flex items-center gap-2">✓ Quản lý dưới 8 bàn chơi</li>
+              <li class="flex items-center gap-2">✓ 2 tài khoản thu ngân</li>
+              <li class="flex items-center gap-2">✓ Quản lý F&B cơ bản</li>
+            </ul>
+          </div>
+          <a href="#cta" class="btn btn-ghost mt-8 w-full">Chọn gói này</a>
         </li>
 
-        <li>
-          <!-- Thẻ nổi bật: cần badge "Được chọn nhiều nhất" -->
-          <h3>Gói CLB Vừa</h3>
-          <p>Quy mô tầm trung, có Caddie, dưới 20 bàn.</p>
-          <p>890.000 ₫<span>/tháng</span></p>
-          <ul>
-            <li>Mọi thứ từ Gói Quán Nhỏ</li>
-            <li>Quản lý dưới 20 bàn chơi</li>
-            <li>Tính tiền hoa hồng Caddie tự động</li>
-            <li>Chốt ca thu ngân, báo cáo doanh thu</li>
-          </ul>
-          <a href="#cta">Bắt đầu dùng thử</a>
+        <!-- Gói 2: Thẻ nổi bật -->
+        <li class="card relative flex h-full flex-col justify-between ring-2 ring-brand-600">
+          <span class="badge absolute -top-3 left-6 bg-brand-600 text-white">Được chọn nhiều nhất</span>
+          <div>
+            <h3 class="text-xl font-bold">Gói CLB Vừa</h3>
+            <p class="mt-1 text-xs text-muted">Quy mô tầm trung, có Caddie, dưới 20 bàn.</p>
+            <p class="mt-6 font-display text-4xl font-extrabold text-brand-600">890.000 ₫<span class="text-sm font-normal text-muted">/tháng</span></p>
+            <ul class="mt-6 space-y-3 text-sm text-muted border-t border-line pt-6">
+              <li class="flex items-center gap-2">✓ Mọi thứ từ Gói Quán Nhỏ</li>
+              <li class="flex items-center gap-2">✓ Quản lý dưới 20 bàn chơi</li>
+              <li class="flex items-center gap-2">✓ Tính hoa hồng Caddie tự động</li>
+              <li class="flex items-center gap-2">✓ Chốt ca thu ngân, báo cáo doanh thu</li>
+            </ul>
+          </div>
+          <a href="#cta" class="btn btn-primary mt-8 w-full">Bắt đầu dùng thử</a>
         </li>
 
-        <li>
-          <h3>Gói Chuỗi CLB</h3>
-          <p>Quy mô lớn, VIP lounge, nhiều chi nhánh.</p>
-          <p>1.990.000 ₫<span>/tháng</span></p>
-          <ul>
-            <li>Không giới hạn số lượng bàn</li>
-            <li>Quản lý chuỗi chi nhánh từ xa</li>
-            <li>Tích hợp công tắc điện tự động tại bàn</li>
-          </ul>
-          <a href="#cta">Liên hệ tư vấn</a>
+        <!-- Gói 3 -->
+        <li class="card flex h-full flex-col justify-between">
+          <div>
+            <h3 class="text-xl font-bold">Gói Chuỗi CLB</h3>
+            <p class="mt-1 text-xs text-muted">Quy mô lớn, VIP lounge, nhiều chi nhánh.</p>
+            <p class="mt-6 font-display text-4xl font-extrabold">1.990.000 ₫<span class="text-sm font-normal text-muted">/tháng</span></p>
+            <ul class="mt-6 space-y-3 text-sm text-muted border-t border-line pt-6">
+              <li class="flex items-center gap-2">✓ Không giới hạn số lượng bàn</li>
+              <li class="flex items-center gap-2">✓ Quản lý chuỗi chi nhánh từ xa</li>
+              <li class="flex items-center gap-2">✓ Tích hợp công tắc điện tự động tại bàn</li>
+            </ul>
+          </div>
+          <a href="./contact.html" class="btn btn-ghost mt-8 w-full">Liên hệ tư vấn</a>
         </li>
       </ul>
     </section>
@@ -351,35 +379,34 @@
     <!-- ============================================================
          9. CÂU HỎI THƯỜNG GẶP (Lưới 2 cột lệch)
          ============================================================ -->
+    <section id="cau-hoi" class="section border-t border-line" aria-labelledby="faq-title">
+      <div class="grid gap-12 lg:grid-cols-[1fr_1.4fr]">
+        <div>
+          <p class="eyebrow">Câu hỏi thường gặp</p>
+          <h2 id="faq-title" class="mt-2 text-3xl font-bold">Giải đáp thắc mắc cho chủ quán</h2>
+          <p class="mt-4 text-muted">Hệ thống chuyển đổi từ ghi tay sang tự động rất đơn giản. Dưới đây là những câu hỏi chúng tôi thường nhận được.</p>
+        </div>
 
-    <section id="cau-hoi" aria-labelledby="faq-title">
-      <div>
-        <p class="eyebrow">Câu hỏi thường gặp</p>
-        <h2 id="faq-title">Giải đáp thắc mắc cho chủ quán</h2>
-        <p>Hệ thống chuyển đổi từ ghi tay sang tự động rất đơn giản. 
-           Dưới đây là những câu hỏi chúng tôi thường nhận được.</p>
-      </div>
+        <div class="space-y-6">
+          <div class="card">
+            <h3 class="font-bold text-lg">Phần mềm có tự động bật tắt đèn bàn bida không?</h3>
+            <p class="mt-2 text-sm text-muted">Có. Gói Chuỗi CLB có hỗ trợ xuất tín hiệu qua module thông minh. Khách mở bàn trên phần mềm thì đèn bàn tự sáng, bấm thanh toán đèn sẽ tự tắt, chống 100% gian lận.</p>
+          </div>
 
-      <div>
-        <div>
-          <h3>Phần mềm có tự động bật tắt đèn bàn bida không?</h3>
-          <p>Có. Gói Chuỗi CLB có hỗ trợ xuất tín hiệu qua module thông minh. 
-            Khách mở bàn trên phần mềm thì đèn bàn tự sáng, bấm thanh toán đèn sẽ tự tắt, chống 100% gian lận.</p>
-        </div>
-        <div>
-          <h3>Mất điện hoặc mất mạng internet thì sao?</h3>
-          <p>Giờ chơi được tính theo mốc thời gian hệ thống nên khi có điện/mạng lại, 
-            bill vẫn sẽ tính thời gian trôi qua chuẩn xác. Không hề bị reset lại từ đầu.</p>
-        </div>
-        <div>
-          <h3>Tôi muốn cài giá giờ chơi buổi sáng rẻ hơn buổi tối có được không?</h3>
-          <p>Hoàn toàn được. Bạn có thể cài đặt khung giờ vàng, giá ngày thường, giá cuối tuần, lễ Tết. 
-            Phần mềm sẽ tự động nội suy và tính tiền chéo khung giờ không lệch một đồng.</p>
-        </div>
-        <div>
-          <h3>Nhân viên thu ngân khó học cách xài không?</h3>
-          <p>Giao diện CueManager thiết kế lấy sơ đồ bàn làm trung tâm. 
-             Chỉ mất đúng 15 phút training là nhân viên part-time mới có thể tự thao tác mở bàn, bán nước.</p>
+          <div class="card">
+            <h3 class="font-bold text-lg">Mất điện hoặc mất mạng internet thì sao?</h3>
+            <p class="mt-2 text-sm text-muted">Giờ chơi được tính theo mốc thời gian hệ thống nên khi có điện/mạng lại, bill vẫn sẽ tính thời gian trôi qua chuẩn xác. Không hề bị reset lại từ đầu.</p>
+          </div>
+
+          <div class="card">
+            <h3 class="font-bold text-lg">Tôi muốn cài giá giờ chơi buổi sáng rẻ hơn buổi tối có được không?</h3>
+            <p class="mt-2 text-sm text-muted">Hoàn toàn được. Bạn có thể cài đặt khung giờ vàng, giá ngày thường, giá cuối tuần, lễ Tết. Phần mềm sẽ tự động nội suy và tính tiền chéo khung giờ không lệch một đồng.</p>
+          </div>
+
+          <div class="card">
+            <h3 class="font-bold text-lg">Nhân viên thu ngân khó học cách xài không?</h3>
+            <p class="mt-2 text-sm text-muted">Giao diện CueManager thiết kế lấy sơ đồ bàn làm trung tâm. Chỉ mất đúng 15 phút training là nhân viên part-time mới có thể tự thao tác mở bàn, bán nước.</p>
+          </div>
         </div>
       </div>
     </section>     
@@ -388,13 +415,13 @@
     <!-- ============================================================
          10. CTA (Call To Action)
          ============================================================ -->
-    <section id="cta" aria-labelledby="cta-title">
-      <div>
-        <h2 id="cta-title">Dẹp bỏ sổ ghi tay, nâng tầm CLB ngay hôm nay</h2>
-        <p>Đăng ký dùng thử 14 ngày miễn phí. Đội ngũ kỹ thuật hỗ trợ import thực đơn và cấu hình sơ đồ bàn trong 2 tiếng.</p>
-        <div>
-          <a href="#">Mở tài khoản miễn phí</a>
-          <a href="tel:+842873001234">Gọi Hotline tư vấn</a>
+    <section id="cta" class="section" aria-labelledby="cta-title">
+      <div class="rounded-3xl bg-brand-600 px-6 py-12 text-center text-white lg:px-16 lg:py-20">
+        <h2 id="cta-title" class="text-3xl font-bold sm:text-4xl">Dẹp bỏ sổ ghi tay, nâng tầm CLB ngay hôm nay</h2>
+        <p class="mx-auto mt-4 max-w-xl text-brand-50/90 text-lg">Đăng ký dùng thử 14 ngày miễn phí. Đội ngũ kỹ thuật hỗ trợ import thực đơn và cấu hình sơ đồ bàn trong 2 tiếng.</p>
+        <div class="mt-8 flex flex-wrap justify-center gap-4">
+          <a href="./contact.html" class="btn bg-white text-brand-600 hover:bg-brand-50 btn-lg">Mở tài khoản miễn phí</a>
+          <a href="tel:+842873001234" class="btn border border-white/30 text-white hover:bg-white/10 btn-lg">Gọi Hotline tư vấn</a>
         </div>
       </div>
     </section>
@@ -402,48 +429,49 @@
   </main>
 
 
-
   <!-- ============================================================
-       FOOTER
+       FOOTER (4 Cột Grid)
        ============================================================ -->
-  <footer>
-    <div>
+  <footer class="border-t border-line bg-surface-alt">
+    <div class="section grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
       <div>
-        <a href="./index.html">
-          <span>C</span>
-          <span>CueManager</span>
+        <a href="./index.html" class="flex items-center gap-2">
+          <span class="grid h-8 w-8 place-items-center rounded-lg bg-brand-600 font-display text-base font-extrabold text-white">C</span>
+          <span class="font-display text-lg font-extrabold">CueManager</span>
         </a>
-        <p>Phần mềm quản lý vận hành tự động chuyên biệt dành cho các Câu lạc bộ Billiards tại Việt Nam.</p>
+        <p class="mt-4 text-xs text-muted leading-relaxed">Phần mềm quản lý vận hành tự động chuyên biệt dành cho các Câu lạc bộ Billiards tại Việt Nam.</p>
       </div>
 
       <nav aria-labelledby="footer-sp">
-        <h2 id="footer-sp">Sản phẩm</h2>
-        <ul>
-          <li><a href="#tinh-nang">Tính năng</a></li>
-          <li><a href="#bang-gia">Bảng giá</a></li>
-          <li><a href="#cach-hoat-dong">Cách hoạt động</a></li>
+        <h2 id="footer-sp" class="text-xs font-bold uppercase tracking-wider text-ink">Sản phẩm</h2>
+        <ul class="mt-4 space-y-2 text-sm text-muted">
+          <li><a href="#tinh-nang" class="hover:text-brand-600">Tính năng</a></li>
+          <li><a href="./pricing.html" class="hover:text-brand-600">Bảng giá</a></li>
+          <li><a href="#cach-hoat-dong" class="hover:text-brand-600">Cách hoạt động</a></li>
         </ul>
       </nav>
 
       <nav aria-labelledby="footer-ht">
-        <h2 id="footer-ht">Hỗ trợ</h2>
-        <ul>
-          <li><a href="#cau-hoi">Câu hỏi thường gặp</a></li>
-          <li><a href="tel:+842873001234">028 7300 9999</a></li>
-          <li><a href="mailto:hotro@cuemanager.vn">hotro@cuemanager.vn</a></li>
+        <h2 id="footer-ht" class="text-xs font-bold uppercase tracking-wider text-ink">Hỗ trợ</h2>
+        <ul class="mt-4 space-y-2 text-sm text-muted">
+          <li><a href="#cau-hoi" class="hover:text-brand-600">Câu hỏi thường gặp</a></li>
+          <li><a href="tel:+842873001234" class="hover:text-brand-600">028 7300 9999</a></li>
+          <li><a href="mailto:hotro@cuemanager.vn" class="hover:text-brand-600">hotro@cuemanager.vn</a></li>
         </ul>
       </nav>
 
       <div>
-        <h2>Địa chỉ</h2>
-        <address>
+        <h2 class="text-xs font-bold uppercase tracking-wider text-ink">Địa chỉ</h2>
+        <address class="mt-4 text-sm text-muted not-italic leading-relaxed">
           97 Võ Văn Tần, Phường Võ Thị Sáu<br />
           Quận 3, TP. Hồ Chí Minh
         </address>
       </div>
     </div>
 
-    <p>© 2026 CueManager. Đồ án Thực hành môn Thiết kế Web - Khoa CNTT - Đại học Mở TP.HCM.</p>
+    <div class="border-t border-line py-6 text-center text-xs text-muted">
+      <p>© 2026 CueManager. Đồ án Thực hành môn Thiết kế Web - Khoa CNTT - Đại học Mở TP.HCM.</p>
+    </div>
   </footer>
 
 </body>

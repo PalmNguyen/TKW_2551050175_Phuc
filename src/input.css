@@ -4,7 +4,6 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme{
-
     /* Màu thương hiệu chính*/
     --color-brand-50:  #f0f9f3;
     --color-brand-100: #dbf0e1;
@@ -20,7 +19,7 @@
 
     /* Chữ và nền (Mỗi vai trò có 1 cặp token sáng/ tối) */
     --color-ink:         #0e1b18;
-    --color-ink-invert:   #f8fafc;
+    --color-ink-invert:  #f8fafc;
 
     --color-muted:        #5a6e67;
     --color-muted-invert: #94a3b8;
@@ -50,12 +49,13 @@
     }
 
     body {
-      @apply bg-surface text-ink font-body antialiased;
+      /* Đã thêm dark:bg-surface-dark và dark:text-ink-invert để nền đổi màu */
+      @apply bg-surface text-ink dark:bg-surface-dark dark:text-ink-invert font-body antialiased transition-colors duration-200;
     }
 
     h1, h2, h3 {
       @apply font-display tracking-tight;
-  }
+    }
 
   :focus-visible {
     @apply outline-2 outline-offset-2 outline-brand-600;
@@ -63,7 +63,7 @@
 }
 
 @layer components {
-    /* Container chuẩn của mọi section, dùng cho toàn bộ trang */
+  /* Container chuẩn của mọi section, dùng cho toàn bộ trang */
   .section {
     @apply mx-auto w-full max-w-6xl px-5 py-20 lg:py-28;
   }
@@ -79,21 +79,26 @@
            disabled:cursor-not-allowed disabled:opacity-50;
   }
   .btn-primary { @apply bg-brand-600 text-white hover:bg-brand-700; }
-  .btn-ghost   { @apply border border-line text-ink hover:bg-surface-alt; }
+  
+  /* Đã gộp phần code bị lặp xuống đây */
+  .btn-ghost   { @apply border border-line text-ink hover:bg-surface-alt dark:border-line-invert dark:text-ink-invert dark:hover:bg-surface-dark-alt; }
+  
   .btn-lg      { @apply px-7 py-3.5 text-base; }
 
-  /* Thẻ dùng chung — buổi 2 dùng cho tính năng và bảng giá */
+  /* Đã gộp phần code bị lặp xuống đây */
   .card {
-    @apply rounded-card border border-line bg-surface p-6;
+    @apply rounded-card border border-line bg-surface p-6 dark:border-line-invert dark:bg-surface-dark-alt;
   }
 
   .badge {
     @apply inline-flex items-center gap-1.5 rounded-pill px-3 py-1 text-xs font-semibold;
   }
 
+  /* Ticket: Cập nhật màu nền và viền cho dark mode */
   .ticket {
-    @apply relative rounded-card border border-line bg-surface p-6 shadow-xl;
+    @apply relative rounded-card border border-line bg-surface p-6 shadow-xl dark:border-line-invert dark:bg-surface-dark-alt;
   }
+  
   .ticket::after {
     content: "";
     @apply absolute inset-x-0 -bottom-2 h-4;
@@ -102,5 +107,25 @@
     );
     background-size: 12px 12px;
     background-repeat: repeat-x;
+  }
+  
+  /* Ticket: Đổi màu cắt viền để tiệp với nền đen thay vì bị lòi màu trắng */
+  .dark .ticket::after {
+    background-image: radial-gradient(
+      circle at 6px 0, transparent 6px, var(--color-surface-dark) 6px
+    );
+  }
+
+  /* Các component cho Form liên hệ */
+  .field-label {
+    @apply block text-sm font-semibold text-ink dark:text-ink-invert mb-1.5;
+  }
+
+  .field-input {
+    @apply w-full rounded-lg border border-line bg-surface px-4 py-2.5 text-sm text-ink focus:border-brand-600 focus:ring-1 focus:ring-brand-600 dark:border-line-invert dark:bg-surface-dark-alt dark:text-ink-invert;
+  }
+
+  .field-error {
+    @apply text-xs text-red-600 mt-1;
   }
 }
