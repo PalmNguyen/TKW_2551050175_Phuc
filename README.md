@@ -1,94 +1,71 @@
 # tkw_2551050175_Phuc
-# CỬA HÀNG MÔ HÌNH (MODEL STORE)
+
+# CueManager
 
 ## 📌 1. Thông tin sản phẩm
-* **Tên sản phẩm:** Model Store (Cửa hàng mô hình)
-* **Mô hình kinh doanh:** Bán lẻ trực tuyến (E-commerce), cung cấp đa dạng các loại mô hình (nhân vật, tĩnh, trưng bày).
+
+* **Tên sản phẩm:** CueManager - Giải pháp quản lý CLB Billiards toàn diện.
+* **Mô hình kinh doanh:** B2B SaaS (Phần mềm dạng dịch vụ cho doanh nghiệp).
 
 ## 👥 2. Hướng đến đối tượng nào?
+
 * **Đối tượng hướng đến:**
-    * Những người đam mê sưu tầm mô hình (figure), các tín đồ anime, manga, game.
-    * Người có nhu cầu mua quà tặng độc đáo hoặc trang trí góc làm việc, không gian sống.
+  * Chủ quán bida và các quản lý chuỗi Câu lạc bộ Billiards.
+  * Nhân viên thu ngân và nhân viên phục vụ tại quán.
 
 ## 💎 3. Giá trị mang lại?
-* **Sản phẩm chất lượng:** Cung cấp mô hình đa dạng, đảm bảo thẩm mỹ và chi tiết sắc nét cho người sưu tầm.
-* **Trải nghiệm mua sắm hiện đại:** Giao diện trực quan, dễ dàng tìm kiếm và lựa chọn sản phẩm theo sở thích.
-* **Kết nối cộng đồng:** Là điểm đến tin cậy cho những người cùng đam mê sở thích sưu tầm mô hình.
+
+* **Tối ưu vận hành:** Hỗ trợ thao tác chuyển và mở bàn nhanh chóng, không gây gián đoạn trải nghiệm của khách hàng.
+* **Chuẩn xác tuyệt đối:** Tính tiền giờ tự động, chính xác đến từng phút theo từng loại bàn cụ thể (Lỗ/Phăng/Carom).
+* **Quản lý tích hợp:** Xử lý bán hàng F&B (đồ ăn, thức uống) dễ dàng và gộp chung vào bill bàn một cách khoa học.
+* **Minh bạch tài chính:** Quản lý số liệu rõ ràng, tự động tính hoa hồng cho Caddie (nhân viên xếp bi), giúp chống thất thoát doanh thu tuyệt đối cho chủ kinh doanh.
 
 ---
 
 ## 🎨 4. Design System (Quy chuẩn Thiết kế)
 
-### 🔴 Bảng màu (Color Palette)
+### 🔴 Bảng màu & các dữ liệu khác (Color Palette)
 
 Chọn màu:
-1. Màu thương hiệu 
-    --color-brand-100: #E0E7FF;
-    --color-brand-300: #A5B4FC;
-    --color-brand-500: #6366F1;
-    --color-brand-600: #4F46E5;
-    --color-brand-700: #4338CA;
 
-2. Màu nhấn: 
-    --color-accent-100: #FEF3C7;
-    --color-accent-300: #FCD34D;
-    --color-accent-500: #F59E0B;
-    --color-accent-600: #D97706;
-    --color-accent-700: #B45309;
+1. Màu thương hiệu
+   --color-brand-50:  #f0f9f3;
+   --color-brand-100: #dbf0e1;
+   --color-brand-500: #389161;
+   --color-brand-600: #27744c;
+   --color-brand-700: #1f5d3e;
+   --color-brand-900: #173d2b;
+2. Màu nhấn:
+   --color-accent-300: #ceaf76;
+   --color-accent-400: #c59d5f;
+   --color-accent-500: #b08042;
+3. Chữ và nền (Mỗi vai trò có 1 cặp token sáng/ tối):
+   --color-ink:         #0e1b18;
+   --color-ink-invert:   #f8fafc;
 
-3. Màu chữ: 
-    --color-ink-100: #FAFAFA;
-    --color-ink-300: #D4D4D8;
-    --color-ink-500: #71717A;
-    --color-ink-700: #3F3F46;
-    --color-ink-900: #18181B;
+  --color-muted:        #5a6e67;
+  --color-muted-invert: #94a3b8;
 
-    --color-muted-300: #D4D4D8;
-    --color-muted-400: #A1A1AA;
-    --color-muted-500: #71717A;
-    --color-muted-600: #52525B;
+  --color-line:         #e0e7e4;
+  --color-line-invert:  #223a33;
 
-    --color-line-100: #F4F4F5;
-    --color-line-200: #E4E4E7;
-    --color-line-300: #D4D4D8;
-    --color-line-700: #3F3F46;
+  --color-surface:      #ffffff;
+  --color-surface-alt:  #f4f7f5;
 
-    --color-surface-50:  #FAFAFA;
-    --color-surface-100: #F4F4F5;
-    --color-surface-200: #E4E4E7;
-    --color-surface-900: #18181B;
-    --color-surface-950: #09090B;
+  --color-surface-dark:     #0b1613;
+  --color-surface-dark-alt: #132521;
 
-    --font-display: "Sora", system-ui, sans-serif;
-    --font-body: "Inter", system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
 
 4. Bo góc:
-    *** 1rem = 16px;
+   --radius-card: 0.875rem;
+   --radius-pill: 999px;
 
-    --radius-card: 0.875rem;
-    --radius-pill: 0.5rem;
+## 🚀 5. Link Deploy Dự Án
 
-    Bảng quy đổi:
-    Figma       TailwindCss
-    2px         rounded-sm
-    4px         rounded
-    6px         rounded-md
-    8px         rounded-lg
-    12px        rounded-xl
-    16px        rounded-2xl
-    24px        rounded-3xl
-    999px       rounded-full //Bo tròn hoàn toàn
+* **URL truy cập: [palmnguyen.github.io/TKW_2551050175_Phuc](https://palmnguyen.github.io/TKW_2551050175_Phuc/)**
 
-5. Heading:
-    --text-h1: 48px;
-    --text-h2: 36px;
-    --text-h3: 28px;
+## ⏳ 7. Sẽ làm lại nếu có thêm thời gian
 
-6. Body:
-    --text-lg: 20px;
-    --text-base: 16px;
-    --text-sm: 14px;
-    --text-xs: 12px; 
-
-7. Padding dọc section:
-    --spacing-section: 96x96 px;
+* Trong quá trình code, em nhận thấy phần **Header và Footer đang bị chép tay lặp lại ba lần** ở cả 3 trang (index.html, pricing.html, contact.html). Đây là giới hạn của HTML tĩnh. Nếu có thêm thời gian và được học các framework web ở môn sau, em sẽ trích xuất chúng thành component thực thụ để dùng chung, giúp code gọn và dễ sửa hơn.
